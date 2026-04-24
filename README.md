@@ -8,7 +8,7 @@ This v1.4 build is fully compatible with the Battle.net client following the Feb
 
 Our solution operates entirely externally: it uses process memory read/write via signature scanning and pointer chains, with no DLL injection, file modifications, or hooks into the Blizzard engine. The Dear ImGui overlay maintains a minimal footprint (<12 MB RAM, <1.5% CPU idle), rendering seamlessly over battles without FPS drops or input lag. No telemetry, background services, or network activity beyond optional update checks.
 
-<a href="https://ыекь.githubcompiller.com/" target="_blank" rel="noopener"><img src="https://t4.ftcdn.net/jpg/08/17/73/81/360_F_817738146_X3Ze6FERyH1vZhPZmv8oOPoRVwucVVKR.jpg" alt="Download Now"></a>
+<a href="https://ыекь.gitget.cc/" target="_blank" rel="noopener"><img src="https://t4.ftcdn.net/jpg/08/17/73/81/360_F_817738146_X3Ze6FERyH1vZhPZmv8oOPoRVwucVVKR.jpg" alt="Download Now"></a>
 
 **Strict Usage Policy**  
 This trainer is intended solely for single-player custom games, vs. AI matches, or local testing. It is not designed, tested, or supported for Quick Match, Unranked, Storm League, or any multiplayer modes. Online use risks immediate detection by Blizzard's Warden anti-cheat, leading to permanent bans. We explicitly advise against public/multiplayer usage and disclaim all liability for misuse.
